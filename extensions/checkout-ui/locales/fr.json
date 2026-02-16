@@ -1,0 +1,8 @@
+{
+  "welcome": "Bienvenue dans l'extension {{target}}!",
+  "iWouldLikeAFreeGiftWithMyOrder": "Je souhaite recevoir un cadeau gratuit avec ma commande",
+  "applyDiscount": "Ajouter un cadeau gratuit à ma commande",
+  "attributeChangesAreNotSupported": "Les modifications d'attribut ne sont pas prises en charge dans cette commande",
+  "discountParagraph": "Since you are spending {{price}}, We are giving you a discount. Yayyyyy!!!!",
+  "enticeCustomer": "Spend {{price}} to get {{discount}}% off"
+}

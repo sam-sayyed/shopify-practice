@@ -1,0 +1,50 @@
+{
+    "cart": {
+        "lines": [
+            {
+                "id": "gid://shopify/CartLine/1",
+                "quantity": 2,
+                "merchandise": {
+                    "id": "gid://shopify/ProductVariant/1",
+                    "title": "Test Product",
+                    "price": {
+                        "amount": "29.99",
+                        "currencyCode": "USD"
+                    }
+                },
+                "cost": {
+                    "amountPerQuantity": {
+                        "amount": "29.99",
+                        "currencyCode": "USD"
+                    },
+                    "subtotalAmount": {
+                        "amount": "59.98",
+                        "currencyCode": "USD"
+                    }
+                }
+            },
+            {
+                "id": "gid://shopify/CartLine/2",
+                "quantity": 1,
+                "merchandise": {
+                    "id": "gid://shopify/ProductVariant/2",
+                    "title": "Test Product 2",
+                    "price": {
+                        "amount": "49.99",
+                        "currencyCode": "USD"
+                    }
+                },
+                "cost": {
+                    "amountPerQuantity": {
+                        "amount": "49.99",
+                        "currencyCode": "USD"
+                    },
+                    "subtotalAmount": {
+                        "amount": "49.99",
+                        "currencyCode": "USD"
+                    }
+                }
+            }
+        ]
+    }
+}

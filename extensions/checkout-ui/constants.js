@@ -1,0 +1,2 @@
+export const DISCOUNT_PERCENTAGE = 10;
+export const MINIMUM_TOTAL_PRICE = 600;
